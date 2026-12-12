@@ -2,7 +2,7 @@
 
 A battle-ready, MOBA-inspired theme for VS Code. Royal gold, mana blue, jungle green, epic purple and fire red on a deep navy battlefield.
 
-![Aestwave Legends](images/preview.jpeg)
+![Aestwave Legends](images/preview.jpg)
 
 ## Install
 
