@@ -1,0 +1,40 @@
+{
+  "name": "aestwave-legends-theme",
+  "displayName": "Aestwave Legends Theme",
+  "description": "A battle-ready MOBA-inspired VS Code theme — royal gold, mana blue, jungle green, epic purple and fire red on a deep navy battlefield.",
+  "version": "0.0.1",
+  "publisher": "AmelitaDelaTorre",
+    "repository": {
+    "type": "git",
+    "url": "https://github.com/aemiedev/aestwave-legends-theme"
+  },
+  "icon": "images/icon.png",
+  "author": {
+    "name": "Amelita Dela Torre"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": ["Themes"],
+  "keywords": [
+    "theme",
+    "gaming",
+    "moba",
+    "fantasy",
+    "gold",
+    "navy",
+    "blue",
+    "purple",
+    "dark theme"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Aestwave Legends",
+        "uiTheme": "vs-dark",
+        "path": "./themes/legends-dark-color-theme.json"
+      }
+    ]
+  },
+  "pricing": "Free"
+}
